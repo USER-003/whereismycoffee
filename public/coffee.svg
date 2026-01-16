@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#a18072"/>
+      <stop offset="100%" style="stop-color:#43302b"/>
+    </linearGradient>
+  </defs>
+  <!-- Taza -->
+  <path d="M20 35 L20 75 Q20 85 30 85 L60 85 Q70 85 70 75 L70 35 Z" 
+        fill="url(#coffeeGrad)" stroke="#43302b" stroke-width="2"/>
+  <!-- Asa -->
+  <path d="M70 40 Q85 40 85 55 Q85 70 70 70" 
+        fill="none" stroke="#43302b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Vapor -->
+  <path d="M35 25 Q38 20 35 15" fill="none" stroke="#a18072" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M45 22 Q48 17 45 12" fill="none" stroke="#a18072" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M55 25 Q58 20 55 15" fill="none" stroke="#a18072" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Crema -->
+  <ellipse cx="45" cy="38" rx="22" ry="5" fill="#e0cec7"/>
+</svg>
